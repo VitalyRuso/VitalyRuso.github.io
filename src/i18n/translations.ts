@@ -1,7 +1,7 @@
 export const en = {
   seo: {
-    title: 'Vitaly Solovyev — Full-Stack / AI Software Developer',
-    description: 'Portfolio of Vitaly Solovyev, a full-stack and AI-enabled software developer based in Madrid, building web products, AI agents, RAG systems and automation tools.',
+    title: 'Vitaly Solovyev — AI & Machine Learning Developer',
+    description: 'Vitaly Solovyev, a software developer based in Madrid, focused on artificial intelligence, machine learning and intelligent systems.',
   },
   common: {
     skipToContent: 'Skip to content',
@@ -19,28 +19,28 @@ export const en = {
     workflowProgress: 'Workflow progress',
     activityLog: 'Activity log',
   },
-  nav: { projects: 'Projects', skills: 'Skills', about: 'About', background: 'Experience / Education', contact: 'Contact' },
+  nav: { projects: 'AI Work', skills: 'Skills', about: 'About', background: 'Experience / Education', contact: 'Contact' },
   hero: {
     location: 'Madrid, Spain',
     name: 'Vitaly Solovyev',
-    roleLead: 'Full-Stack / AI-Enabled',
+    roleLead: 'AI & Machine Learning',
     roleAccent: 'Software Developer',
-    description: 'Building practical web products, AI-assisted tools, automation workflows and retrieval-based applications.',
-    viewProjects: 'View Projects',
-    demoNote: 'Explore interactive project demos',
+    description: 'Exploring artificial intelligence and machine learning through intelligent systems, local language models and practical software engineering.',
+    viewProjects: 'Explore My Work',
+    demoNote: 'Practical AI experiments and interactive demos',
     exploringLabel: 'Currently exploring',
-    exploring: 'Rust · AI Agents · RAG Systems · Developer Tooling',
+    exploring: 'Machine Learning · Local LLMs · AI Agents · RAG',
     terminalLabel: 'Developer focus overview',
-    productDeveloper: 'Product-minded developer',
-    stack: 'Frontend · Backend · Data · AI',
-    buildValue: 'end-to-end products',
-    aiValue: 'useful, controlled, grounded',
-    modeValue: 'learn → ship → iterate',
+    productDeveloper: 'AI-focused developer',
+    stack: 'AI · ML · Software Engineering',
+    buildValue: 'intelligent systems',
+    aiValue: 'local LLMs & agents',
+    modeValue: 'research → test → iterate',
   },
   projects: {
-    eyebrow: 'Selected work',
-    title: 'Projects built around real problems.',
-    description: 'A selection of end-to-end products spanning browser automation, local-first AI tooling, retrieval systems and generative workflows.',
+    eyebrow: 'Applied AI',
+    title: 'Exploring AI in practice.',
+    description: 'Selected experiments in AI agents, local-first tooling, retrieval systems and generative workflows.',
     allRepositories: 'Explore all repositories on GitHub',
     descriptions: {
       actionpilot: 'Human-in-the-loop browser agent that analyzes the active tab, proposes safe actions and executes them only after explicit user confirmation.',
@@ -57,33 +57,33 @@ export const en = {
   },
   skills: {
     eyebrow: 'Toolkit',
-    title: 'Across the full product stack.',
-    description: 'Tools selected for the job at hand—from responsive interfaces to data infrastructure and AI-enabled workflows.',
+    title: 'From software engineering to AI.',
+    description: 'A software engineering toolkit for building, integrating and evaluating intelligent systems.',
     groups: { frontend: 'Frontend', backend: 'Backend', data: 'Data', ai: 'AI', tools: 'Tools' },
     alsoUsed: 'Also used',
   },
   about: {
     eyebrow: 'About',
-    title: 'Curious across layers. Focused on outcomes.',
+    title: 'Focused on artificial intelligence.',
     paragraphs: [
-      'Vitaly is a software developer focused on building end-to-end products and AI-enabled tools. He works across frontend, backend, data and integration layers.',
-      'He is especially interested in practical AI, thoughtful automation and developer tooling that makes complex work clearer and more useful.',
+      'I am a software developer focused on artificial intelligence and machine learning, currently studying Computer Engineering with an AI specialization.',
+      'My current interests include local language models, multi-agent systems, context optimization, efficient inference and reliable AI workflows.',
     ],
-    tags: ['Practical AI', 'End-to-end thinking', 'Useful systems'],
+    tags: ['Intelligent systems', 'Applied AI', 'Efficient inference'],
     tagsLabel: 'Working principles',
   },
   experience: {
     label: 'Hands-on work',
-    title: 'Project & Practical Experience',
+    title: 'Applied AI & Software Engineering',
     items: [
-      'Full-stack web application development',
-      'Responsive interface architecture',
-      'Complex UI elements',
-      'Navigation and hamburger systems',
-      'Cards and animations',
+      'Local LLM experimentation',
+      'Multi-agent orchestration',
+      'Context and prompt optimization',
+      'Inference performance evaluation',
+      'Retrieval-augmented generation (RAG)',
       'Scraping and data tooling',
       'API integrations',
-      'End-to-end feature implementation',
+      'Software development and testing',
       'Work in small development teams',
     ],
     note: 'Project-based and practical experience — separate from formal employment',
@@ -106,8 +106,8 @@ export const en = {
   },
   contact: {
     eyebrow: 'Contact',
-    title: 'Let’s build something useful.',
-    description: 'Explore the code, follow the work, or connect professionally.',
+    title: 'Let’s connect and build.',
+    description: 'Open to opportunities in AI, machine learning and software development.',
   },
   footer: { builtWith: 'Built with React & TypeScript.', backToTop: 'Back to top' },
   demos: {
@@ -231,18 +231,18 @@ export type Translation = typeof en
 
 export const es = {
   seo: {
-    title: 'Vitaly Solovyev — Desarrollador Full-Stack / IA',
-    description: 'Portfolio de Vitaly Solovyev, desarrollador Full-Stack y de soluciones con IA en Madrid: productos web, agentes, sistemas RAG y automatización.',
+    title: 'Vitaly Solovyev — Desarrollador de IA y Machine Learning',
+    description: 'Vitaly Solovyev, desarrollador de software en Madrid centrado en inteligencia artificial, aprendizaje automático y sistemas inteligentes.',
   },
   common: {
     skipToContent: 'Saltar al contenido', mainNavigation: 'Navegación principal', backToTopLabel: 'Vitaly Solovyev, volver al inicio', openNavigation: 'Abrir navegación', closeNavigation: 'Cerrar navegación', language: 'Idioma', technologies: 'tecnologías', tryDemo: 'Probar demo', liveApp: 'Aplicación', interactiveDemoLabel: 'Demo interactiva del producto · simulación local · sin llamadas a API', resetDemo: 'Reiniciar demo', closeDemo: 'Cerrar demo', workflowProgress: 'Progreso del flujo', activityLog: 'Registro de actividad',
   },
-  nav: { projects: 'Proyectos', skills: 'Tecnologías', about: 'Sobre mí', background: 'Experiencia / Formación', contact: 'Contacto' },
+  nav: { projects: 'IA aplicada', skills: 'Tecnologías', about: 'Sobre mí', background: 'Experiencia / Formación', contact: 'Contacto' },
   hero: {
-    location: 'Madrid, España', name: 'Vitaly Solovyev', roleLead: 'Desarrollador', roleAccent: 'Full-Stack / IA', description: 'Desarrollo productos web, herramientas con IA, automatización y aplicaciones basadas en recuperación de información.', viewProjects: 'Ver proyectos', demoNote: 'Explora las demos interactivas de los proyectos', exploringLabel: 'Explorando ahora', exploring: 'Rust · Agentes de IA · Sistemas RAG · Herramientas para desarrollo', terminalLabel: 'Resumen del perfil de desarrollo', productDeveloper: 'Desarrollador orientado a producto', stack: 'Frontend · Backend · Datos · IA', buildValue: 'productos de principio a fin', aiValue: 'útil, controlada y fundamentada', modeValue: 'aprender → crear → mejorar',
+    location: 'Madrid, España', name: 'Vitaly Solovyev', roleLead: 'Desarrollador de', roleAccent: 'IA / Machine Learning', description: 'Exploro la inteligencia artificial y el aprendizaje automático mediante sistemas inteligentes, modelos de lenguaje locales e ingeniería de software.', viewProjects: 'Ver mi trabajo', demoNote: 'Experimentos de IA y demos interactivas', exploringLabel: 'Explorando ahora', exploring: 'Machine Learning · LLM locales · Agentes de IA · RAG', terminalLabel: 'Resumen del perfil de desarrollo', productDeveloper: 'Desarrollador centrado en IA', stack: 'IA · ML · Ingeniería de software', buildValue: 'sistemas inteligentes', aiValue: 'LLM locales y agentes', modeValue: 'investigar → probar → mejorar',
   },
   projects: {
-    eyebrow: 'Proyectos destacados', title: 'Productos creados para problemas reales.', description: 'Una selección de productos completos: automatización del navegador, herramientas de IA local-first, sistemas de recuperación y flujos generativos.', allRepositories: 'Ver todos los repositorios en GitHub',
+    eyebrow: 'IA aplicada', title: 'Explorando la IA en la práctica.', description: 'Experimentos con agentes de IA, herramientas locales, sistemas de recuperación y flujos generativos.', allRepositories: 'Ver todos los repositorios en GitHub',
     descriptions: {
       actionpilot: 'Agente de navegador con supervisión humana que analiza la pestaña activa, propone acciones seguras y solo las ejecuta con confirmación explícita.',
       workspace: 'Centro de control local-first para flujos de proyecto, herramientas especializadas y ejecución controlada con IA.',
@@ -251,21 +251,21 @@ export const es = {
     },
     codes: { actionpilot: 'observar → proponer → confirmar → ejecutar', workspace: 'proyectos / herramientas / agentes / tareas', 'spain-helper': 'pregunta → recuperar → fundamentar → responder', 'visual-foundry': 'prompt × escena × generación' },
   },
-  skills: { eyebrow: 'Tecnologías', title: 'Trabajo en todas las capas del producto.', description: 'Herramientas elegidas según el problema: desde interfaces adaptables hasta datos y flujos con IA.', groups: { frontend: 'Frontend', backend: 'Backend', data: 'Datos', ai: 'IA', tools: 'Herramientas' }, alsoUsed: 'También he utilizado' },
+  skills: { eyebrow: 'Tecnologías', title: 'De la ingeniería de software a la IA.', description: 'Tecnologías para desarrollar, integrar y evaluar sistemas inteligentes.', groups: { frontend: 'Frontend', backend: 'Backend', data: 'Datos', ai: 'IA', tools: 'Herramientas' }, alsoUsed: 'También he utilizado' },
   about: {
-    eyebrow: 'Sobre mí', title: 'Curiosidad por todas las capas. Foco en resultados.',
-    paragraphs: ['Vitaly es desarrollador de software centrado en crear productos completos y herramientas con IA. Trabaja en frontend, backend, datos e integraciones.', 'Le interesan especialmente la IA práctica, la automatización bien diseñada y las herramientas que simplifican el trabajo técnico complejo.'],
-    tags: ['IA práctica', 'Visión de principio a fin', 'Sistemas útiles'], tagsLabel: 'Principios de trabajo',
+    eyebrow: 'Sobre mí', title: 'Centrado en la inteligencia artificial.',
+    paragraphs: ['Soy desarrollador de software centrado en la inteligencia artificial y el aprendizaje automático. Actualmente estudio Ingeniería Informática con especialización en IA.', 'Me interesan los modelos de lenguaje locales, los sistemas multiagente, la optimización del contexto, la inferencia eficiente y los flujos de IA fiables.'],
+    tags: ['Sistemas inteligentes', 'IA aplicada', 'Inferencia eficiente'], tagsLabel: 'Principios de trabajo',
   },
   experience: {
-    label: 'Trabajo práctico', title: 'Experiencia práctica y proyectos',
-    items: ['Desarrollo de aplicaciones web full-stack', 'Arquitectura de interfaces responsive', 'Elementos complejos de UI', 'Sistemas de navegación y menús hamburguesa', 'Tarjetas y animaciones', 'Herramientas de scraping y datos', 'Integraciones con API', 'Implementación completa de funcionalidades', 'Trabajo en pequeños equipos de desarrollo'],
+    label: 'Trabajo práctico', title: 'IA aplicada e ingeniería de software',
+    items: ['Experimentación con LLM locales', 'Orquestación multiagente', 'Optimización de contexto y prompts', 'Evaluación del rendimiento de inferencia', 'Generación aumentada por recuperación (RAG)', 'Herramientas de scraping y datos', 'Integraciones con API', 'Desarrollo y pruebas de software', 'Trabajo en pequeños equipos de desarrollo'],
     note: 'Experiencia práctica y de proyectos — separada del empleo formal',
   },
   education: {
     eyebrow: 'Trayectoria', title: 'Formación e idiomas.', damTitle: 'DAM — Desarrollo de Aplicaciones Multiplataforma', damMeta: 'Finalizado · 2026', smrTitle: 'SMR — Sistemas Microinformáticos y Redes', smrMeta: 'Finalizado', unirTitle: 'Ingeniería Informática — UNIR', unirMeta: '2026/27 · Especialización en IA', languagesTitle: 'Idiomas', languages: [{ name: 'Ruso', level: 'Nativo' }, { name: 'Castellano', level: 'B2' }, { name: 'Inglés', level: 'B2' }],
   },
-  contact: { eyebrow: 'Contacto', title: 'Construyamos algo útil.', description: 'Explora el código, sigue el trabajo o conecta profesionalmente.' },
+  contact: { eyebrow: 'Contacto', title: 'Conectemos y construyamos.', description: 'Abierto a oportunidades en IA, aprendizaje automático y desarrollo de software.' },
   footer: { builtWith: 'Creado con React y TypeScript.', backToTop: 'Volver arriba' },
   demos: {
     actionpilot: {
@@ -287,18 +287,18 @@ export const es = {
 
 export const ru = {
   seo: {
-    title: 'Vitaly Solovyev — Full-Stack / AI-разработчик',
-    description: 'Портфолио Виталия Соловьёва — Full-Stack и AI-разработчика из Мадрида: веб-продукты, AI-агенты, RAG-системы и автоматизация.',
+    title: 'Vitaly Solovyev — ИИ и машинное обучение',
+    description: 'Виталий Соловьёв — разработчик из Мадрида, специализирующийся на искусственном интеллекте, машинном обучении и интеллектуальных системах.',
   },
   common: {
     skipToContent: 'Перейти к содержанию', mainNavigation: 'Основная навигация', backToTopLabel: 'Vitaly Solovyev, наверх', openNavigation: 'Открыть меню', closeNavigation: 'Закрыть меню', language: 'Язык', technologies: 'технологии', tryDemo: 'Попробовать', liveApp: 'Приложение', interactiveDemoLabel: 'Интерактивное демо продукта · работает локально · без API', resetDemo: 'Сбросить демо', closeDemo: 'Закрыть демо', workflowProgress: 'Этапы процесса', activityLog: 'Журнал событий',
   },
-  nav: { projects: 'Проекты', skills: 'Навыки', about: 'Обо мне', background: 'Опыт / Образование', contact: 'Контакты' },
+  nav: { projects: 'Прикладной ИИ', skills: 'Навыки', about: 'Обо мне', background: 'Опыт / Образование', contact: 'Контакты' },
   hero: {
-    location: 'Мадрид, Испания', name: 'Vitaly Solovyev', roleLead: 'Full-Stack /', roleAccent: 'AI-разработчик', description: 'Разрабатываю веб-продукты, инструменты с ИИ, автоматизацию и приложения на основе технологий поиска и RAG.', viewProjects: 'Проекты', demoNote: 'Попробовать интерактивные демо проектов', exploringLabel: 'Сейчас изучаю', exploring: 'Rust · AI-агенты · RAG-системы · Инструменты разработчика', terminalLabel: 'Профиль разработчика', productDeveloper: 'Разработчик с продуктовым мышлением', stack: 'Фронтенд · Бэкенд · Данные · ИИ', buildValue: 'продукты полного цикла', aiValue: 'практично, управляемо, обоснованно', modeValue: 'изучить → создать → улучшить',
+    location: 'Мадрид, Испания', name: 'Vitaly Solovyev', roleLead: 'Искусственный интеллект', roleAccent: 'Machine Learning', description: 'Изучаю искусственный интеллект и машинное обучение, разрабатываю интеллектуальные системы и экспериментирую с локальными языковыми моделями.', viewProjects: 'Мои работы', demoNote: 'Практические AI-эксперименты и интерактивные демо', exploringLabel: 'Сейчас изучаю', exploring: 'Machine Learning · Локальные LLM · AI-агенты · RAG', terminalLabel: 'Профиль разработчика', productDeveloper: 'Разработчик в области ИИ', stack: 'ИИ · ML · Разработка ПО', buildValue: 'интеллектуальные системы', aiValue: 'локальные LLM и агенты', modeValue: 'исследовать → проверить → улучшить',
   },
   projects: {
-    eyebrow: 'Избранные проекты', title: 'Продукты для реальных задач.', description: 'Проекты полного цикла: автоматизация браузера, локальные AI-инструменты, системы поиска и генеративные процессы.', allRepositories: 'Все репозитории на GitHub',
+    eyebrow: 'Прикладной ИИ', title: 'ИИ на практике.', description: 'Эксперименты с AI-агентами, локальными инструментами, системами поиска и генеративными процессами.', allRepositories: 'Все репозитории на GitHub',
     descriptions: {
       actionpilot: 'Браузерный агент с участием человека: анализирует активную вкладку, предлагает безопасные действия и выполняет их только после подтверждения.',
       workspace: 'Локальный центр управления проектами, специализированными инструментами и контролируемым выполнением AI-задач.',
@@ -307,17 +307,17 @@ export const ru = {
     },
     codes: { actionpilot: 'наблюдать → предложить → подтвердить → выполнить', workspace: 'проекты / инструменты / агенты / задачи', 'spain-helper': 'вопрос → поиск → контекст → ответ', 'visual-foundry': 'запрос × сцена × генерация' },
   },
-  skills: { eyebrow: 'Инструменты', title: 'Работа на всех уровнях продукта.', description: 'Технологии подбираются под задачу: от адаптивных интерфейсов до данных и AI-процессов.', groups: { frontend: 'Фронтенд', backend: 'Бэкенд', data: 'Данные', ai: 'ИИ', tools: 'Инструменты' }, alsoUsed: 'Также использовал' },
+  skills: { eyebrow: 'Инструменты', title: 'От разработки ПО к искусственному интеллекту.', description: 'Технологии для разработки, интеграции и оценки интеллектуальных систем.', groups: { frontend: 'Фронтенд', backend: 'Бэкенд', data: 'Данные', ai: 'ИИ', tools: 'Инструменты' }, alsoUsed: 'Также использовал' },
   about: {
-    eyebrow: 'Обо мне', title: 'Интерес ко всем уровням. Фокус на результате.', paragraphs: ['Виталий — разработчик программного обеспечения, который создаёт продукты полного цикла и инструменты с ИИ. Работает с фронтендом, бэкендом, данными и интеграциями.', 'Особый интерес — практический ИИ, продуманная автоматизация и инструменты разработчика, которые упрощают сложную техническую работу.'], tags: ['Практический ИИ', 'Системное мышление', 'Полезные продукты'], tagsLabel: 'Принципы работы',
+    eyebrow: 'Обо мне', title: 'Фокус на искусственном интеллекте.', paragraphs: ['Я разработчик программного обеспечения, занимаюсь искусственным интеллектом и машинным обучением. Изучаю компьютерную инженерию со специализацией в области ИИ.', 'Мои интересы — локальные языковые модели, мультиагентные системы, оптимизация контекста, эффективный инференс и надёжные AI-процессы.'], tags: ['Интеллектуальные системы', 'Прикладной ИИ', 'Эффективный инференс'], tagsLabel: 'Принципы работы',
   },
   experience: {
-    label: 'Практическая работа', title: 'Проектный и практический опыт', items: ['Разработка full-stack веб-приложений', 'Архитектура адаптивных интерфейсов', 'Сложные элементы интерфейса', 'Навигация и мобильные меню', 'Карточки и анимации', 'Парсинг и инструменты обработки данных', 'Интеграции с API', 'Реализация функций полного цикла', 'Работа в небольших командах разработки'], note: 'Проектный и практический опыт — отдельно от официального трудоустройства',
+    label: 'Практическая работа', title: 'Прикладной ИИ и разработка ПО', items: ['Эксперименты с локальными LLM', 'Оркестрация мультиагентных систем', 'Оптимизация контекста и промптов', 'Оценка производительности инференса', 'Системы RAG', 'Парсинг и инструменты обработки данных', 'Интеграции с API', 'Разработка и тестирование ПО', 'Работа в небольших командах разработки'], note: 'Проектный и практический опыт — отдельно от официального трудоустройства',
   },
   education: {
     eyebrow: 'Подготовка', title: 'Образование и языки.', damTitle: 'DAM — Desarrollo de Aplicaciones Multiplataforma', damMeta: 'Завершено · 2026', smrTitle: 'SMR — Sistemas Microinformáticos y Redes', smrMeta: 'Завершено', unirTitle: 'Инженерия информатики — UNIR', unirMeta: '2026/27 · специализация в области ИИ', languagesTitle: 'Языки', languages: [{ name: 'Русский', level: 'Родной' }, { name: 'Испанский / Castellano', level: 'B2' }, { name: 'Английский', level: 'B2' }],
   },
-  contact: { eyebrow: 'Контакты', title: 'Создадим что-то полезное.', description: 'Посмотрите код и проекты или свяжитесь со мной профессионально.' },
+  contact: { eyebrow: 'Контакты', title: 'Открыт к сотрудничеству.', description: 'Открыт к возможностям в области ИИ, машинного обучения и разработки ПО.' },
   footer: { builtWith: 'Создано с помощью React и TypeScript.', backToTop: 'Наверх' },
   demos: {
     actionpilot: {

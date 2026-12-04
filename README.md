@@ -1,6 +1,6 @@
-# Vitaly Solovyev — Full-Stack / AI Developer
+# Vitaly Solovyev — AI & Machine Learning Developer
 
-An interactive portfolio for a Madrid-based software developer building full-stack products, AI-enabled tools, retrieval systems and controlled automation workflows.
+An interactive portfolio for a Madrid-based software developer focused on artificial intelligence, machine learning, local language models and intelligent systems.
 
 ## Live Portfolio
 
@@ -11,7 +11,7 @@ Available in English, Spanish and Russian.
 - [GitHub](https://github.com/VitalyRuso)
 - [LinkedIn](https://www.linkedin.com/in/vitaly-solovyev-515568426/)
 
-## Featured Projects
+## Applied AI Projects
 
 - **ActionPilot** — Human-in-the-loop browser agent that observes, proposes and waits for approval before execution.
 - **AI Workspace Control Center** — Local-first command center for project workflows and controlled AI-assisted tasks.
