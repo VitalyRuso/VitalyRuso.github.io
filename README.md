@@ -1,50 +1,35 @@
-# Vitaly Solovyev — AI & Machine Learning Developer
+# Vitaly Solovyev
 
-**Artificial Intelligence · Machine Learning · Intelligent Systems**
+Software developer and Computer Engineering student specializing in AI. Based in Madrid, Spain.
 
-Madrid, Spain · Computer Engineering student (AI specialization)
-
-I build LLM-powered tools, RAG pipelines and AI agents, focusing on reliable automation and efficient local inference. My work combines software engineering with practical AI experimentation, model evaluation and the development of local-first intelligent systems.
+I work with local LLMs, RAG and AI agents, and I'm studying machine learning. I'm particularly interested in making AI applications faster and less resource-intensive.
 
 [Portfolio](https://vitalyruso.github.io/) · [GitHub](https://github.com/VitalyRuso) · [LinkedIn](https://www.linkedin.com/in/vitaly-solovyev-515568426/) · [Email](mailto:vitalijsolovev837@gmail.com)
 
-## Current Focus
+## Tech stack
 
-- **LLM Engineering:** local language models, integration and inference optimization.
-- **AI Agents:** multi-agent orchestration, task decomposition and controlled execution.
-- **RAG:** retrieval pipelines, vector search and grounded responses.
-- **AI Optimization:** context compression, adaptive prompts and resource-efficient workflows.
-- **Machine Learning:** ongoing study, experimentation and model evaluation.
-- **Software Engineering:** APIs, data systems, testing and deployment.
-
-## Technical Stack
-
-`Python` · `LLMs` · `RAG` · `Qdrant` · `Docker` · `SQL`
-
-| Area | Technologies and tools |
+| Area | Technologies |
 | --- | --- |
-| AI | Local LLMs, AI agents, RAG, prompt engineering |
+| AI | Local LLMs, RAG, AI agents, prompt engineering |
 | Backend | Python, Node.js, Rust, Axum, REST APIs |
-| Data | PostgreSQL, SQLite, Qdrant, Firestore |
+| Databases | PostgreSQL, SQLite, Qdrant, Firestore |
 | Frontend | TypeScript, React, Vite, HTML, CSS |
-| Developer tools | Git, GitHub, Docker, Google Cloud Run |
+| Tools | Git, GitHub, Docker, Google Cloud Run |
 
-## Applied AI Work
+## Projects
 
-Selected experiments in intelligent systems, retrieval and AI-assisted automation:
-
-- [ActionPilot](https://github.com/VitalyRuso/actionpilot) — human-in-the-loop browser agent.
+- [ActionPilot](https://github.com/VitalyRuso/actionpilot) — browser agent with human approval.
 - [AI Workspace Control Center](https://github.com/VitalyRuso/ai-workspace-control-center) — local-first AI-assisted project workflows.
-- [Spain Helper](https://github.com/VitalyRuso/helper) — retrieval-augmented information assistant.
-- **Visual Foundry** — experimental generative 2D/3D workflows.
+- [Spain Helper](https://github.com/VitalyRuso/helper) — RAG-based information assistant.
+- Visual Foundry — experiments with generative 2D and 3D workflows.
 
 The portfolio includes interactive client-side simulations of these workflows. The simulations do not require API keys or live AI services.
 
-## Portfolio Website
+## About this site
 
-The website is available in English, Spanish and Russian. Built with React 19, TypeScript, Vite, CSS and Lucide icons, with local translations and automated deployment through GitHub Pages.
+Built with React 19, TypeScript, Vite, CSS and Lucide icons. Available in English, Spanish and Russian.
 
-### Local Development
+### Run locally
 
 Node.js 22.12+ (or a compatible newer version) and npm are required.
 
@@ -53,7 +38,7 @@ npm ci
 npm run dev
 ```
 
-### Production Build
+### Build
 
 ```bash
 npm run lint
@@ -62,11 +47,3 @@ npm run preview
 ```
 
 The [GitHub Actions workflow](.github/workflows/deploy.yml) builds and publishes `dist/` to GitHub Pages on pushes to `main`.
-
-## Contact
-
-Open to opportunities in AI, machine learning and software development.
-
-- Email: [vitalijsolovev837@gmail.com](mailto:vitalijsolovev837@gmail.com)
-- LinkedIn: [Vitaly Solovyev](https://www.linkedin.com/in/vitaly-solovyev-515568426/)
-- GitHub: [VitalyRuso](https://github.com/VitalyRuso)
