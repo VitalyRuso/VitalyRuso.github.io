@@ -10,6 +10,7 @@ import {
   Languages,
   Layers3,
   Linkedin,
+  Mail,
   ServerCog,
   Sparkles,
   Terminal,
@@ -56,14 +57,14 @@ function App() {
               </h1>
               <p className="hero-description">{t.hero.description}</p>
               <div className="hero-actions">
-                <a className="button button-primary" href="#projects">
-                  {t.hero.viewProjects} <ArrowDown size={17} aria-hidden="true" />
+                <a className="button button-primary" href="mailto:vitalijsolovev837@gmail.com" title="vitalijsolovev837@gmail.com">
+                  <Mail size={17} aria-hidden="true" /> {t.hero.contactMe}
                 </a>
                 <a className="button button-secondary" href={links.github} target="_blank" rel="noopener noreferrer">
                   <Github size={17} aria-hidden="true" /> GitHub
                 </a>
-                <a className="text-link" href={links.linkedin} target="_blank" rel="noopener noreferrer">
-                  LinkedIn <ArrowRight size={16} aria-hidden="true" />
+                <a className="text-link" href="#projects">
+                  {t.hero.viewProjects} <ArrowDown size={16} aria-hidden="true" />
                 </a>
               </div>
               <p className="hero-demo-note"><Sparkles size={14} aria-hidden="true" /> {t.hero.demoNote}</p>

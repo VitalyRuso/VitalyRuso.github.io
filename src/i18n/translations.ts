@@ -25,11 +25,11 @@ export const en = {
     name: 'Vitaly Solovyev',
     roleLead: 'AI & Machine Learning',
     roleAccent: 'Software Developer',
-    description: 'Exploring artificial intelligence and machine learning through intelligent systems, local language models and practical software engineering.',
-    viewProjects: 'Explore My Work',
+    description: 'I build LLM-powered tools, RAG pipelines and AI agents, focusing on reliable automation and efficient local inference.',
+    viewProjects: 'Explore My Work', contactMe: 'Email me',
     demoNote: 'Practical AI experiments and interactive demos',
-    exploringLabel: 'Currently exploring',
-    exploring: 'Machine Learning · Local LLMs · AI Agents · RAG',
+    exploringLabel: 'Tech stack',
+    exploring: 'Python · LLM · RAG · Qdrant · Docker · SQL',
     terminalLabel: 'Developer focus overview',
     productDeveloper: 'AI-focused developer',
     stack: 'AI · ML · Software Engineering',
@@ -239,7 +239,7 @@ export const es = {
   },
   nav: { projects: 'IA aplicada', skills: 'Tecnologías', about: 'Sobre mí', background: 'Experiencia / Formación', contact: 'Contacto' },
   hero: {
-    location: 'Madrid, España', name: 'Vitaly Solovyev', roleLead: 'Desarrollador de', roleAccent: 'IA / Machine Learning', description: 'Exploro la inteligencia artificial y el aprendizaje automático mediante sistemas inteligentes, modelos de lenguaje locales e ingeniería de software.', viewProjects: 'Ver mi trabajo', demoNote: 'Experimentos de IA y demos interactivas', exploringLabel: 'Explorando ahora', exploring: 'Machine Learning · LLM locales · Agentes de IA · RAG', terminalLabel: 'Resumen del perfil de desarrollo', productDeveloper: 'Desarrollador centrado en IA', stack: 'IA · ML · Ingeniería de software', buildValue: 'sistemas inteligentes', aiValue: 'LLM locales y agentes', modeValue: 'investigar → probar → mejorar',
+    location: 'Madrid, España', name: 'Vitaly Solovyev', roleLead: 'Desarrollador de', roleAccent: 'IA / Machine Learning', description: 'Desarrollo herramientas con LLM, pipelines RAG y agentes de IA, con enfoque en automatización fiable e inferencia local eficiente.', viewProjects: 'Ver mi trabajo', contactMe: 'Escríbeme', demoNote: 'Experimentos de IA y demos interactivas', exploringLabel: 'Tecnologías', exploring: 'Python · LLM · RAG · Qdrant · Docker · SQL', terminalLabel: 'Resumen del perfil de desarrollo', productDeveloper: 'Desarrollador centrado en IA', stack: 'IA · ML · Ingeniería de software', buildValue: 'sistemas inteligentes', aiValue: 'LLM locales y agentes', modeValue: 'investigar → probar → mejorar',
   },
   projects: {
     eyebrow: 'IA aplicada', title: 'Explorando la IA en la práctica.', description: 'Experimentos con agentes de IA, herramientas locales, sistemas de recuperación y flujos generativos.', allRepositories: 'Ver todos los repositorios en GitHub',
@@ -295,7 +295,7 @@ export const ru = {
   },
   nav: { projects: 'Прикладной ИИ', skills: 'Навыки', about: 'Обо мне', background: 'Опыт / Образование', contact: 'Контакты' },
   hero: {
-    location: 'Мадрид, Испания', name: 'Vitaly Solovyev', roleLead: 'Искусственный интеллект', roleAccent: 'Machine Learning', description: 'Изучаю искусственный интеллект и машинное обучение, разрабатываю интеллектуальные системы и экспериментирую с локальными языковыми моделями.', viewProjects: 'Мои работы', demoNote: 'Практические AI-эксперименты и интерактивные демо', exploringLabel: 'Сейчас изучаю', exploring: 'Machine Learning · Локальные LLM · AI-агенты · RAG', terminalLabel: 'Профиль разработчика', productDeveloper: 'Разработчик в области ИИ', stack: 'ИИ · ML · Разработка ПО', buildValue: 'интеллектуальные системы', aiValue: 'локальные LLM и агенты', modeValue: 'исследовать → проверить → улучшить',
+    location: 'Мадрид, Испания', name: 'Vitaly Solovyev', roleLead: 'Искусственный интеллект', roleAccent: 'Machine Learning', description: 'Разрабатываю инструменты на базе LLM, RAG-пайплайны и AI-агентов с акцентом на надёжную автоматизацию и эффективный локальный инференс.', viewProjects: 'Мои работы', contactMe: 'Написать', demoNote: 'Практические AI-эксперименты и интерактивные демо', exploringLabel: 'Стек', exploring: 'Python · LLM · RAG · Qdrant · Docker · SQL', terminalLabel: 'Профиль разработчика', productDeveloper: 'Разработчик в области ИИ', stack: 'ИИ · ML · Разработка ПО', buildValue: 'интеллектуальные системы', aiValue: 'локальные LLM и агенты', modeValue: 'исследовать → проверить → улучшить',
   },
   projects: {
     eyebrow: 'Прикладной ИИ', title: 'ИИ на практике.', description: 'Эксперименты с AI-агентами, локальными инструментами, системами поиска и генеративными процессами.', allRepositories: 'Все репозитории на GitHub',
